@@ -25,15 +25,16 @@
 | 路径 | 说明 |
 | --- | --- |
 | `目录说明.md` | 交付目录说明：目录内容、备份/还原模块说明、启动方式、运行验证记录、kysec 注意事项、产物校验 |
+| `使用说明.md` | 85 KB 完整使用说明：18 个功能模块 + 7 个运维工具逐项讲解、命令与判断依据、常见故障处理 |
 | `一键备份_小白操作手册.md` | 5 步操作、12 类备份内容逐条列原位置与「不备份会怎样」、重装后两种放回方式 |
 | `一键还原_小白操作手册.md` | 4 步操作、还原后做什么、放错了怎么办、常见问题 |
+| `运行验证截图/` | 10 张 v2.7 实机截图：首页、自选存放位置、扫描清单、备份完成、校验一致、读取清单、预演、开始还原、还原完成、重启服务 |
 | `源码/麒麟运管.py`、`源码/截图.py` | 程序入口与截图辅助脚本 |
-| `源码/kylinops/` | 全部后端模块：core（配置/审计）、app（窗口与页面注册）、backup（一键备份）、restore（一键还原）、maintenance（kysec/系统修复/体检）、samba（共享管家）、users、extras（硬件/USB/目录管家）、appstore、kb（知识库）、snapshot（快照）、icons、theme、privilege、driverbuild（驱动编译）、deepops（深度运维：共享联调/安全基线/报修包/APT 回滚） |
-| `源码/kylinops/ui/` | 全部界面页面：home（首页）、kylin_pages、widgets、dialogs、backup、restore、share、users 等 |
+| `源码/kylinops/` | 全部后端模块 16 个：core、app、backup、restore、maintenance、samba、users、extras、appstore、kb、snapshot、icons、theme、privilege、driverbuild、deepops |
+| `源码/kylinops/ui/` | 全部界面页面 9 个：home（首页）、modules（各工作台功能页）、kylin_pages、widgets、dialogs、backup、restore、share、users |
 
-> **已上传**：`源码/` 下 29 个文本文件中的 28 个。
-> **尚未上传（体积超出连接器单条消息上限）**：`源码/kylinops/ui/modules.py`（129,628 字节）、`使用说明.md`（85,423 字节）；另有 64 MB 的 LoongArch64 可执行程序与 10 张运行验证截图（GitHub 连接器只能逐文件传文本，不支持二进制）。
-> 上述 4 项仍完整保存在本地交付目录 `麒麟运管_LoongArch64\`，如需一并入仓库，建议改用本机 git（PAT 认证）直接推送。
+> **本仓库已收全文本内容**：`源码/` 29 个源文件全部到位、《使用说明.md》与 10 张运行验证截图齐全。
+> 64 MB 的 LoongArch64 可执行程序超出仓库常规单文件体积，放在 **Releases → `v2.7-loongarch64`** 作为发布附件下载，SHA256 见上，下载后校验一致即可使用。
 
 ## 运行与构建
 
