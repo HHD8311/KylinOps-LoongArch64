@@ -311,10 +311,10 @@ def i_trash(p):
 def i_pencil(p):
     path = QPainterPath()
     path.moveTo(4, 20)
-    path.lineTo(4.4, 15.6)
+    path.lineTo(5, 15.6)
     path.lineTo(15.8, 4.8)
     path.lineTo(19.2, 8.2)
-    path.lineTo(8, 19.4)
+    path.lineTo(8.4, 19)
     path.closeSubpath()
     p.drawPath(path)
     _line(p, 14.2, 6.4, 17.6, 9.8)
